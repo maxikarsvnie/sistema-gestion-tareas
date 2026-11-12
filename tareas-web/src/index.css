@@ -1,0 +1,25 @@
+
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #ffffff;
+  background: #11111b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #11111b;
+  color: #ffffff;
+}
+
+body {
+  min-height: 100vh;
+}

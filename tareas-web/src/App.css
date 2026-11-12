@@ -1,0 +1,377 @@
+
+/* CONTENEDOR PRINCIPAL */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.App {
+  width: min(1050px, 92%);
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+/* ENCABEZADO */
+.App-header {
+  margin-bottom: 30px;
+}
+
+.App-header h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 8px 0;
+  color: #ffffff;
+}
+
+.App-header .subtitulo {
+  color: #a78bfa !important;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* TARJETAS */
+.tarjeta {
+  background: #181825;
+  border: 1px solid #302b46;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+/* RESUMEN */
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+
+.resumen > div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 18px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 18px;
+}
+
+.icono-resumen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: #30234f;
+  color: #a78bfa !important;
+  font-size: 2.8rem !important;
+  line-height: 1;
+  font-weight: bold;
+  margin: 0;
+}
+
+.datos-resumen {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.datos-resumen span {
+  color: #a1a1aa !important;
+  font-size: 1.3rem !important;
+  font-weight: 600;
+}
+
+.datos-resumen h2 {
+  color: #a78bfa;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.datos-resumen span {
+  color: #a1a1aa;
+  font-size: 0.9rem;
+}
+
+.datos-resumen h2 {
+  color: #a78bfa;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.resumen span {
+  color: #a1a1aa;
+  font-size: 0.9rem;
+}
+
+.resumen h2 {
+  color: #a78bfa;
+  font-size: 2rem;
+  margin: 8px 0 0;
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.filtros button {
+  min-width: 120px;
+  height: 32px;
+  padding: 0 20px;
+  border-radius: 25px;
+  background: #171322 !important;
+  color: #c4b5fd !important;
+  border: 1px solid #302544;
+  font-size: 0.95rem;
+}
+
+.filtros button.activo {
+  background: #4c1d95 !important;
+  color: white !important;
+  border-color: #6d28d9;
+}
+
+/* LISTA DE TAREAS */
+.lista-tareas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* TARJETAS DE TAREAS */
+.tarea-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  background: #29213f;
+  border: 1px solid #453465;
+  border-radius: 10px;
+}
+
+.tarea-info {
+  flex: 1;
+  text-align: left;
+  margin-right: auto;
+}
+
+/* CHECK CIRCULAR */
+.btn-check {
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid #a78bfa;
+  background: transparent;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.btn-check:hover {
+  background: #4c1d95;
+  transform: none;
+}
+
+.completada .btn-check {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.estado-completada {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.estado-pendiente {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.icono-basura {
+  font-size: 1.5rem;
+}
+
+.completada .tarea-info h3 {
+  text-decoration: line-through;
+  color: #a1a1aa;
+}
+
+/* INFORMACIÓN DE LA TAREA */
+.tarea-info h3 {
+  color: #ffffff;
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.tarea-prioridad {
+  color: #a78bfa;
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+}
+
+.tarea-estado {
+  color: #c4b5fd;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* ACCIONES DE LA TAREA */
+.tarea-acciones {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-alternar {
+  background: #dc2626;
+  color: white;
+}
+
+.btn-alternar:hover {
+  background: #b91c1c;
+}
+
+.btn-eliminar {
+  background: #7c3aed;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background: #6d28d9;
+}
+
+/* FORMULARIO */
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 180px auto;
+  gap: 15px;
+  align-items: end;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #39334f;
+}
+
+.formulario h3 {
+  grid-column: 1 / -1;
+  color: white;
+  margin: 0;
+}
+
+.formulario input,
+.formulario select {
+  width: 100%;
+  height: 46px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 1px solid #39334f;
+  background: #11111b;
+  color: white;
+  outline: none;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.15);
+}
+
+/* BOTÓN AGREGAR TAREA */
+.formulario button {
+  height: 46px;
+  padding: 0 22px;
+  background: #7c3aed;
+  color: white;
+  border-radius: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.formulario button:hover {
+  background: #6d28d9;
+}
+
+.icono-agregar {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* BOTONES GENERALES */
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 11px 16px;
+  background: #7c3aed;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #6d28d9;
+  transform: translateY(-2px);
+}
+
+/* ELIMINAR COMPLETADAS */
+.btn-eliminar-todas {
+  margin-top: 25px;
+  background: #7f1d35;
+}
+
+.btn-eliminar-todas:hover {
+  background: #991b3b;
+}
+
+/* ERRORES */
+.error {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  padding: 12px;
+  border-radius: 9px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+  .App {
+    padding: 25px 0;
+  }
+
+  .App-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+}
